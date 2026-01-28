@@ -48,7 +48,7 @@ export function Header() {
                     </nav>
 
                     <button className={styles.menuBtn} onClick={() => setIsMenuOpen(!isMenuOpen)}>
-                        {isMenuOpen ? <X size={24} color="#FFF" /> : <Menu size={24} color="#FFF" />}
+                        {isMenuOpen ? <X size={24} color="#2C5D77" /> : <Menu size={24} color="#2C5D77" />}
                     </button>
                 </div>
             </motion.header >

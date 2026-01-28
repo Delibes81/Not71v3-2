@@ -1,16 +1,26 @@
 :root {
-  /* Brand Palette - Quiet Luxury */
-  --color-midnight: #2C5D77; /* Deep Slate Blue - Primary Bg */
-  --color-dark-navy: #1A3A4D; /* Darker accent for gradients */
-  --color-champagne: #E5D3B3; /* Warm Gold - Accents */
-  --color-cream: #F9F7F2;     /* Off-White - Text */
-  --color-glass: rgba(255, 255, 255, 0.05);
-  --color-glass-heavy: rgba(23, 48, 62, 0.85);
-  
-  --font-serif: var(--font-playfair);
-  --font-sans: var(--font-manrope);
-  
-  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+  /* Light Vanguard Palette - High Contrast */
+  --canvas-white: #FFFFFF;
+  --action-blue: #204E66;
+  /* Deep Slate Blue */
+  --text-grey: #40444B;
+  /* Darker Cool Grey */
+  --text-dark: #0A0A0A;
+
+  --border-light: rgba(0, 0, 0, 0.12);
+  --border-strong: rgba(0, 0, 0, 0.25);
+
+  /* Semantic Map */
+  --bg-primary: var(--canvas-white);
+  --text-primary: var(--action-blue);
+  --text-body: var(--text-grey);
+  --color-accent: var(--action-blue);
+
+  /* Fonts */
+  --font-main: var(--font-inter);
+
+  /* Motion */
+  --ease-vanguard: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 * {
@@ -24,25 +34,31 @@ html {
 }
 
 body {
-  color: var(--color-cream);
-  background-color: var(--color-midnight);
-  font-family: var(--font-sans), sans-serif;
-  line-height: 1.7;
+  color: var(--text-body);
+  background-color: var(--bg-primary);
+  font-family: var(--font-main), sans-serif;
+  line-height: 1.5;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: var(--color-champagne);
-  color: var(--color-midnight);
+  background-color: var(--action-blue);
+  color: #FFFFFF;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-serif), serif;
-  color: var(--color-cream);
-  font-weight: 400; /* Lighter weights for elegance */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-main), sans-serif;
+  /* No Serifs */
+  color: var(--action-blue);
+  font-weight: 600;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 a {
@@ -52,15 +68,11 @@ a {
 
 /* Utilities */
 .container {
-  max-width: 1400px; /* Wider for cinematic feel */
+  max-width: 1600px;
+  /* Wider for that expansiveness */
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 4vw;
 }
 
-/* Glassmorphism Utility */
-.glass {
-  background: var(--color-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
+/* Removed Glassmorphism utility to keep things 'Solid' and 'Clean' 
+   unless specifically requested for a tech feel later */

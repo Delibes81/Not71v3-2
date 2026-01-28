@@ -1,99 +1,97 @@
 .footer {
-    background-color: #0f222e;
-    /* Darkest Navy */
-    color: var(--color-cream);
-    padding: 8rem 0 4rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    background-color: var(--canvas-white);
+    color: var(--text-grey);
+    padding: 6rem 0 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .footerContainer {
     display: grid;
     grid-template-columns: 1fr;
     gap: 4rem;
-    margin-bottom: 6rem;
+    margin-bottom: 4rem;
 }
 
 .logoWrapper {
     margin-bottom: 2rem;
-    opacity: 1;
 }
 
 .logo {
-    filter: brightness(0) invert(1);
+    /* Assuming logo is white-ish, invert to dark slate */
+    filter: invert(1) hue-rotate(180deg) brightness(0.3) saturate(3);
     height: auto;
 }
 
-.footerHeading {
-    font-family: var(--font-playfair);
-    font-size: 5rem;
-    /* Massive Typography */
-    line-height: 1;
-    color: var(--color-cream);
-    opacity: 0.1;
-    text-transform: uppercase;
-    margin-bottom: 2rem;
-    word-break: break-all;
+.column {
+    display: flex;
+    flex-direction: column;
 }
 
 .subHeading {
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 0.1em;
-    color: var(--color-champagne);
+    color: var(--text-grey);
+    font-weight: 700;
+    /* Bold for definition */
     margin-bottom: 2rem;
+    opacity: 1;
+    /* Removed transparency */
 }
 
 .text {
-    font-size: 1.1rem;
-    opacity: 0.6;
+    font-size: 1rem;
+    color: var(--text-grey);
     max-width: 300px;
-    font-weight: 300;
+    line-height: 1.6;
+    font-weight: 400;
+    /* Ensure not too thin */
 }
 
 .footerNav {
     display: flex;
     flex-direction: column;
+    gap: 0.75rem;
 }
 
 .link {
-    display: block;
-    font-family: var(--font-playfair);
-    font-size: 2rem;
-    color: var(--color-cream);
-    opacity: 0.5;
-    transition: all 0.3s;
-    margin-bottom: 0.5rem;
+    font-family: var(--font-main);
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--action-blue);
+    text-decoration: none;
+    transition: transform 0.2s var(--ease-vanguard);
 }
 
 .link:hover {
-    opacity: 1;
-    transform: translateX(10px);
-    color: var(--color-champagne);
-    text-decoration: none;
+    transform: translateX(5px);
+    color: #1A3A4D;
 }
 
 .contactItem {
     display: flex;
     align-items: flex-start;
     gap: 1rem;
-    margin-bottom: 1.5rem;
-    opacity: 0.7;
+    margin-bottom: 1.25rem;
+    font-size: 0.95rem;
+    color: var(--text-grey);
 }
 
 .icon {
-    color: var(--color-champagne);
-    margin-top: 4px;
+    color: var(--action-blue);
+    margin-top: 3px;
+    flex-shrink: 0;
 }
 
 .copyright {
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
     padding-top: 2rem;
     text-align: center;
-    font-size: 0.8rem;
-    opacity: 0.3;
+    font-size: 0.75rem;
+    color: var(--text-grey);
+    opacity: 0.5;
     text-transform: uppercase;
-    letter-spacing: 0.1em;
-    background-color: transparent;
+    letter-spacing: 0.05em;
 }
 
 @media (min-width: 1024px) {

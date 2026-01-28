@@ -2,55 +2,64 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0.75rem 1.5rem;
-    border-radius: 4px;
-    font-weight: 600;
-    font-size: 1rem;
-    transition: all 0.2s ease-in-out;
+    padding: 0.875rem 2rem;
+    border-radius: 0;
+    /* Sharp Edges for Vanguard */
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: all 0.3s var(--ease-vanguard);
     cursor: pointer;
     border: 1px solid transparent;
     text-decoration: none;
+    font-family: var(--font-main);
 }
 
 .button:disabled {
-    opacity: 0.6;
+    opacity: 0.5;
     cursor: not-allowed;
 }
 
 .primary {
-    background-color: var(--color-primary);
-    color: #fff;
+    background-color: var(--action-blue);
+    color: #FFFFFF;
+    border-color: var(--action-blue);
 }
 
 .primary:hover:not(:disabled) {
-    background-color: var(--color-secondary);
+    background-color: #1A3A4D;
+    /* Darker Slate */
+    border-color: #1A3A4D;
+    transform: translateY(-2px);
 }
 
 .secondary {
-    background-color: var(--color-secondary);
-    color: #fff;
+    background-color: #F0F2F5;
+    /* Light Grey */
+    color: var(--action-blue);
 }
 
 .secondary:hover:not(:disabled) {
-    background-color: var(--color-primary);
+    background-color: #E0E2E5;
 }
 
 .outline {
     background-color: transparent;
-    border-color: var(--color-primary);
-    color: var(--color-primary);
+    border-color: var(--action-blue);
+    color: var(--action-blue);
 }
 
 .outline:hover:not(:disabled) {
-    background-color: var(--color-primary);
-    color: #fff;
+    background-color: var(--action-blue);
+    color: #FFFFFF;
 }
 
 .ghost {
     background-color: transparent;
-    color: var(--color-primary);
+    color: var(--action-blue);
 }
 
 .ghost:hover:not(:disabled) {
-    background-color: rgba(44, 93, 119, 0.1);
+    background-color: rgba(44, 93, 119, 0.05);
 }

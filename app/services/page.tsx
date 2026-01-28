@@ -9,27 +9,29 @@ export default function ServicesPage() {
         <div className={styles.main}>
             <Header />
 
-            {/* Page Hero */}
+            {/* Vanguard Hero: Split Layout */}
             <div className={styles.hero}>
-                <div className={styles.heroBg}>
-                    <Image
-                        src="/office-detail.png"
-                        alt="Office Architecture"
-                        fill
-                        style={{ objectFit: "cover" }}
-                        priority
-                        className={styles.heroImage}
-                    />
-                    <div className={styles.overlay}></div>
-                </div>
-                <div className={`container ${styles.heroContent}`}>
+                <div className={styles.heroContent}>
                     <h1 className={styles.title}>Nuestros Servicios</h1>
-                    <p className={styles.subtitle}>Excelencia y rigor jurídico en cada trámite.</p>
+                    <p className={styles.subtitle}>
+                        Soluciones jurídicas de precisión para un entorno complejo.
+                        Desde operaciones corporativas hasta la protección patrimonial, garantizamos rigor y transparencia.
+                    </p>
+                </div>
+
+                <div className={styles.heroImageContainer}>
+                    <Image
+                        src="/services-hero-new.png"
+                        alt="Detalle Arquitectónico y Legal"
+                        fill
+                        className={styles.heroImage}
+                        priority
+                    />
                 </div>
             </div>
 
-            {/* Accordion Section - Reusing the component for consistency */}
-            <div className={styles.content}>
+            {/* Accordion Section */}
+            <div className={`container ${styles.content}`}>
                 <ServicesAccordion />
             </div>
 

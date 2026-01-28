@@ -1,110 +1,156 @@
 .main {
-    background-color: var(--color-midnight);
+    background-color: var(--canvas-white);
     min-height: 100vh;
-    padding-top: 10rem;
-    /* Space for fixed header */
+    padding-top: 140px;
+    padding-bottom: 8rem;
 }
 
-.container {
+.modelContainer {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 4vw;
+}
+
+/* Intro Section */
+.introSection {
     display: grid;
     grid-template-columns: 1fr;
     gap: 4rem;
     margin-bottom: 8rem;
 }
 
-.imageWrapper {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 3/4;
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-}
-
 .title {
-    font-family: var(--font-playfair);
-    font-size: 3rem;
-    color: var(--color-cream);
-    line-height: 1.1;
-    margin-bottom: 0.5rem;
-}
-
-.role {
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--color-champagne);
-    margin-bottom: 2rem;
+    font-family: var(--font-main);
+    font-size: 3.5rem;
+    color: var(--action-blue);
+    line-height: 1;
+    margin-bottom: 1rem;
+    letter-spacing: -0.04em;
     font-weight: 600;
 }
 
-.divider {
-    width: 60px;
-    height: 2px;
-    background-color: var(--color-champagne);
-    margin-bottom: 2rem;
-    opacity: 0.5;
-}
-
-.bio p {
+.subtitle {
     font-size: 1.1rem;
-    color: rgba(249, 247, 242, 0.8);
-    /* Cream with opacity */
+    color: var(--action-blue);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.textBlock {
+    max-width: 800px;
+}
+
+.textBlock p {
+    font-size: 1.125rem;
+    color: var(--text-grey);
     margin-bottom: 1.5rem;
-    line-height: 1.8;
-    font-weight: 300;
+    line-height: 1.7;
 }
 
-.credentials {
-    margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+.highlight {
+    color: var(--action-blue);
+    font-weight: 600;
 }
 
-.credentials h3 {
-    font-family: var(--font-playfair);
-    font-size: 1.5rem;
-    color: var(--color-cream);
-    margin-bottom: 1rem;
-}
-
-.credentials ul {
-    list-style: none;
-    padding: 0;
-}
-
-.credentials li {
-    margin-bottom: 0.8rem;
-    color: rgba(255, 255, 255, 0.6);
+/* Image */
+.mainImageWrapper {
     position: relative;
-    padding-left: 1.5rem;
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    margin-bottom: 2rem;
 }
 
-.credentials li::before {
-    content: "•";
-    color: var(--color-champagne);
-    position: absolute;
-    left: 0;
+.mainImage {
+    object-fit: cover;
+    filter: grayscale(10%);
 }
 
 @media (min-width: 1024px) {
-    .container {
+    .introSection {
         grid-template-columns: 1fr 1fr;
+        align-items: flex-start;
         gap: 6rem;
-        align-items: center;
     }
 
-    .imageColumn {
-        order: 2;
-        /* Image on right for variety from Home page editorial */
+    .mainImageWrapper {
+        aspect-ratio: 4/3;
+        margin-bottom: 0;
     }
+}
 
-    .textColumn {
-        order: 1;
-    }
 
-    .title {
-        font-size: 4.5rem;
-    }
+/* Team Grid */
+.teamSection {
+    margin-top: 8rem;
+}
+
+.teamHeading {
+    font-size: 2.5rem;
+    color: var(--action-blue);
+    margin-bottom: 4rem;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 1rem;
+    display: inline-block;
+}
+
+.teamGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.memberCard {
+    background-color: transparent;
+    transition: transform 0.3s var(--ease-vanguard);
+}
+
+.memberCard:hover {
+    transform: translateY(-5px);
+}
+
+.memberImageWrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    background-color: #f0f0f0;
+}
+
+.memberImage {
+    object-fit: cover;
+    transition: scale 0.5s ease;
+}
+
+.memberCard:hover .memberImage {
+    scale: 1.05;
+}
+
+.memberName {
+    font-size: 1.25rem;
+    color: var(--action-blue);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.memberRole {
+    font-size: 0.9rem;
+    color: var(--text-grey);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.memberSpecialty {
+    font-size: 0.9rem;
+    color: var(--text-grey);
+    margin-top: 0.5rem;
+    font-style: italic;
+    font-weight: 400;
+    /* ensured weight */
 }

@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
-import { Manrope, Playfair_Display } from "next/font/google"; // New Fonts
+import { Inter } from "next/font/google"; // Light Vanguard Font
 import "./globals.css";
 import { ScrollToTop } from "@/components/scroll-to-top";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-});
-
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -25,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body className={`${manrope.variable} ${playfair.variable} antialiased`}>
+      <body className={`${inter.variable} antialiased`}>
         <ScrollToTop />
         {children}
       </body>
