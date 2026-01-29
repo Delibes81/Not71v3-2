@@ -27,7 +27,7 @@ export function Hero() {
             opacity: 1,
             transition: {
                 duration: 1.2,
-                ease: vanguardEase
+                ease: [0.16, 1, 0.3, 1] as const
             }
         }
     };
@@ -40,7 +40,7 @@ export function Hero() {
             scale: 1,
             transition: {
                 duration: 1.5,
-                ease: vanguardEase,
+                ease: [0.16, 1, 0.3, 1] as const,
                 delay: 0.2
             }
         }
@@ -83,7 +83,7 @@ export function Hero() {
                     variants={imageVariants}
                 >
                     <Image
-                        src="/hero-vanguard.png"
+                        src="/hero-house.png"
                         alt="Arquitectura Vanguardista Notaría 71"
                         fill
                         className={styles.heroImage}

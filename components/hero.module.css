@@ -74,11 +74,9 @@
 }
 
 /* Extreme typography scaling for desktop */
-@media (min-width: 1024px) {
-    .title {
-        font-size: 6rem;
-        /* Huge */
-    }
+.title {
+    font-size: 4.5rem;
+    /* Balanced */
 }
 
 .subtitle {

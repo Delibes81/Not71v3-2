@@ -58,8 +58,10 @@
 .imageContainer {
     position: relative;
     width: 100%;
-    height: 600px;
+    /* Let height adjust or be generous */
+    height: 700px;
     overflow: hidden;
+    border-radius: 4px;
 }
 
 /* Optional: offset image for asymmetry */
@@ -71,6 +73,8 @@
     .imageContainer {
         margin-left: -50px;
         /* Slight overlap or pull */
+        height: 800px;
+        /* Taller on desktop */
     }
 }
 

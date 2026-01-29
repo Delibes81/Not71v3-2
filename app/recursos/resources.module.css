@@ -3,7 +3,7 @@
     min-height: 100vh;
     padding-top: 140px;
     /* Header space */
-    padding-bottom: 8rem;
+    /* padding-bottom removed */
 }
 
 .container {

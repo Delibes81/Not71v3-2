@@ -8,25 +8,25 @@ const team = [
         name: "Lic. Roberto Silva",
         role: "Derecho Corporativo",
         specialty: "Fusiones, Adquisiciones y Gobierno Corporativo",
-        image: "/lawyer-1.png"
+        image: "/lawyer-1-polanco.png"
     },
     {
         name: "Lic. Elena V. Torres",
         role: "Derecho Inmobiliario",
         specialty: "Desarrollos, Fideicomisos y Regímenes de Propiedad",
-        image: "/lawyer-2.png"
+        image: "/lawyer-2-polanco.png"
     },
     {
         name: "Lic. Marco Antonio Ruiz",
         role: "Litigio Fiscal y Administrativo",
         specialty: "Defensa Patrimonial y Estrategia Fiscal",
-        image: "/lawyer-3.png"
+        image: "/lawyer-3-polanco.png"
     },
     {
         name: "Lic. Patricia M. Duran",
         role: "Sucesiones y Patrimonio",
         specialty: "Planeación Sucesoria y Protección de Activos",
-        image: "/lawyer-4.png"
+        image: "/lawyer-4-polanco.png"
     }
 ];
 
@@ -40,23 +40,29 @@ export default function NosotrosPage() {
                 {/* Intro Section with Notary Portrait/Statement */}
                 <section className={styles.introSection}>
                     <div className={styles.textColumn}>
-                        <h1 className={styles.title}>Nuestra Firma</h1>
-                        <p className={styles.subtitle}>Tradición. Ética. Rigor Jurídico.</p>
+                        <h1 className={styles.title}>Nuestra Notaría</h1>
 
-                        <div className={styles.textBlock}>
-                            <p>
-                                <span className={styles.highlight}>Notaría 71 CDMX</span> representa la evolución del derecho notarial en México.
-                                Bajo la dirección del <strong>Lic. Eduardo J. Muñoz Pinchetti</strong>, nuestra firma trasciende
-                                el concepto tradicional de notaría para establecerse como una institución de certeza jurídica integral.
-                            </p>
-                            <p>
-                                Entendemos que cada firma, cada documento y cada protocolo resguarda el patrimonio y el legado de nuestros clientes.
-                                Por ello, eliminamos la burocracia innecesaria y nos enfocamos en una ejecución pulcra, eficiente y estrictamente apegada a la legalidad.
-                            </p>
-                            <p>
-                                Nuestro enfoque es quirúrgico: analizamos cada caso con profundidad técnica para ofrecer soluciones que previenen conflictos futuros
-                                y blindan los intereses de quienes confían en nosotros.
-                            </p>
+                        <h2 className={styles.sectionSubtitle}>TRADICIÓN, ÉTICA Y EXCELENCIA</h2>
+                        <div className={styles.separator}></div>
+                        <p>
+                            En <strong>Notaría 71</strong>, entendemos que la certeza jurídica es el cimiento de su patrimonio.
+                            Bajo la titularidad del <strong>Lic. Eduardo J. Muñoz Pinchetti</strong>, hemos conformado un equipo de abogados de élite,
+                            comprometidos con la excelencia y la discreción.
+                        </p>
+                        <p>
+                            Nuestro cuerpo jurídico combina la experiencia de décadas con una visión moderna del derecho notarial.
+                            Cada miembro de nuestro equipo está altamente especializado en áreas clave: corporativo, inmobiliario y sucesiones,
+                            garantizando una atención integral y personalizada.
+                        </p>
+
+                        <div className={styles.commitmentSection}>
+                            <div className={styles.separator}></div>
+                            <h3 className={styles.commitmentTitle}>Nuestro Compromiso</h3>
+                            <ul className={styles.commitmentList}>
+                                <li>Atención personalizada por abogados senior.</li>
+                                <li>Rigor técnico en cada instrumento notarial.</li>
+                                <li>Eficiencia y transparencia en la gestión.</li>
+                            </ul>
                         </div>
                     </div>
 
@@ -64,7 +70,7 @@ export default function NosotrosPage() {
                         <div className={styles.mainImageWrapper}>
                             {/* Reusing the notary portrait or a new one if available. Using original for continuity of the specific person. */}
                             <Image
-                                src="/notary-portrait.png"
+                                src="/notary-portrait-updated.jpg"
                                 alt="Lic. Eduardo J. Muñoz Pinchetti"
                                 fill
                                 className={styles.mainImage}

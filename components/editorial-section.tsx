@@ -28,8 +28,11 @@ export function EditorialSection() {
                             con una visión moderna y eficiente del servicio público.
                         </p>
                         <p className={styles.bodyText}>
-                            Nos distinguimos por un trato personalizado, discreción absoluta y una ejecución impecable
                             en operaciones inmobiliarias, corporativas y sucesorias de alto nivel.
+                        </p>
+                        <p className={styles.bodyText}>
+                            Nuestro compromiso es blindar el patrimonio de nuestros clientes mediante instrumentos jurídicos sólidos,
+                            ofreciendo asesoría preventiva y soluciones legales que perduran en el tiempo.
                         </p>
                         <Button className={styles.readMoreBtn} variant="outline" href="/nosotros">
                             Conozca al Equipo
@@ -49,10 +52,10 @@ export function EditorialSection() {
                         {/* Abstract Architectural or Portrait Image */}
                         <div className={styles.imageContainer}>
                             <Image
-                                src="/notary-portrait.png"
+                                src="/notary-portrait-updated.jpg"
                                 alt="Lic. Eduardo J. Muñoz Pinchetti"
                                 fill
-                                style={{ objectFit: 'cover' }}
+                                style={{ objectFit: 'cover', objectPosition: 'top center' }}
                                 className={styles.portrait}
                             />
                         </div>

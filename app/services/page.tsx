@@ -21,7 +21,7 @@ export default function ServicesPage() {
 
                 <div className={styles.heroImageContainer}>
                     <Image
-                        src="/services-hero-new.png"
+                        src="/services-house.png"
                         alt="Detalle Arquitectónico y Legal"
                         fill
                         className={styles.heroImage}

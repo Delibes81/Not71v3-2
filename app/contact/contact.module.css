@@ -2,29 +2,53 @@
     background-color: var(--color-midnight);
     min-height: 100vh;
     padding-top: 10rem;
-    background-image: linear-gradient(to bottom, rgba(44, 93, 119, 0.2), #0f222e), url('/office-detail.png');
+    background-image: linear-gradient(to bottom, rgba(230, 240, 255, 0.4), rgba(255, 255, 255, 0.1)), url('/contact-house.png');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
 }
 
 .container {
+    margin-bottom: 6rem;
+    max-width: 1200px;
+    /* Optional constraint relative to previous */
+}
+
+/* Unified Glass Wrapper */
+.contentWrapper {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+
     display: grid;
     grid-template-columns: 1fr;
-    gap: 4rem;
-    margin-bottom: 6rem;
+    /* Stack by default */
+}
+
+.infoColumn {
+    padding: 3rem;
+    /* Removed individual glass styles */
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    /* Separator on mobile */
 }
 
 .heading {
     font-family: var(--font-playfair);
     font-size: 3.5rem;
-    color: var(--color-cream);
+    color: var(--action-blue);
     margin-bottom: 1.5rem;
 }
 
 .intro {
     font-size: 1.2rem;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-body);
+    font-weight: 500;
     margin-bottom: 3rem;
     font-weight: 300;
 }
@@ -36,7 +60,7 @@
 }
 
 .icon {
-    color: var(--color-champagne);
+    color: var(--action-blue);
     flex-shrink: 0;
 }
 
@@ -44,29 +68,30 @@
     font-family: var(--font-sans);
     font-size: 0.9rem;
     text-transform: uppercase;
-    color: var(--color-champagne);
+    color: var(--action-blue);
     margin-bottom: 0.5rem;
     letter-spacing: 0.1em;
 }
 
 .item p {
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--text-body);
+    font-weight: 500;
 }
 
 /* Glass Form */
+/* Glass Form - cleaned up */
 .form {
-    background: rgba(23, 48, 62, 0.7);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
     padding: 3rem;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 4px;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    height: 100%;
 }
 
 .formTitle {
     font-family: var(--font-playfair);
     font-size: 2rem;
-    color: var(--color-cream);
+    color: var(--action-blue);
     margin-bottom: 2rem;
 }
 
@@ -79,17 +104,18 @@
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--action-blue);
+    font-weight: 600;
     margin-bottom: 0.5rem;
 }
 
 .group input,
 .group textarea {
     width: 100%;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(0, 0, 0, 0.1);
     padding: 1rem;
-    color: var(--color-cream);
+    color: var(--text-body);
     font-family: var(--font-sans);
     transition: border-color 0.3s;
 }
@@ -97,8 +123,8 @@
 .group input:focus,
 .group textarea:focus {
     outline: none;
-    border-color: var(--color-champagne);
-    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--action-blue);
+    background: rgba(255, 255, 255, 0.8);
 }
 
 .submitBtn {
@@ -119,8 +145,14 @@
 }
 
 @media (min-width: 1024px) {
-    .container {
+
+    /* Restore the 2-column distribution INSIDE the wrapper */
+    .contentWrapper {
         grid-template-columns: 1fr 1fr;
-        gap: 6rem;
+    }
+
+    .infoColumn {
+        border-bottom: none;
+        border-right: 1px solid rgba(0, 0, 0, 0.05);
     }
 }

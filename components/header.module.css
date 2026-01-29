@@ -5,13 +5,15 @@
     width: 100%;
     z-index: 100;
     transition: all 0.4s var(--ease-vanguard);
-    background-color: transparent;
-    padding: 2rem 0;
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 0.75rem 0;
 }
 
 .scrolled {
     background-color: rgba(255, 255, 255, 0.95);
-    padding: 1rem 0;
+    padding: 0.5rem 0;
     box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.05);
     /* Very subtle separator */
 }
