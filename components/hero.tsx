@@ -83,7 +83,7 @@ export function Hero() {
                     variants={imageVariants}
                 >
                     <Image
-                        src="/hero-house.png"
+                        src="/Not71fachada.webp"
                         alt="Arquitectura Vanguardista Notaría 71"
                         fill
                         className={styles.heroImage}
